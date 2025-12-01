@@ -354,11 +354,11 @@ body {
 }
 
 func main() {
-	port := flag.Int("p", 8080, "port to listen on")
+	port := flag.Int("p", 1365, "port to listen on")
 	flag.Parse()
 
-	http.HandleFunc("/random", randomHandler)
+	http.HandleFunc("/", randomHandler)
 	addr := fmt.Sprintf(":%d", *port)
-	log.Printf("listening on http://localhost%s/random", addr)
+	log.Printf("listening on http://localhost%s/?narrow=nt", addr)
 	log.Fatal(http.ListenAndServe(addr, nil))
 }
