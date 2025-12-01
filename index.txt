@@ -1,0 +1,9 @@
+
+language|ka
+invalidParamTitle|არასწორი პარამეტრი
+invalidParamMessage|პარამეტრი <code>%s</code> არასწორია
+acceptedValuesMessage|მისაღები მნიშვნელობები:
+noVersesError|არცერთი მუხლი არ მოიძებნა
+bookNotFoundError|წიგნი ვერ მოიძებნა
+decompressionError|დისკომპრესია ვერ შესრულდა
+versePageTitleFormat|%s (სტრიქონი %d/%d)
